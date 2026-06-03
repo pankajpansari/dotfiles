@@ -1,0 +1,7 @@
+[user]
+	email = pankaj.pansari1@gmail.com
+	name = pankajpansari
+[core]
+	editor = vim
+[credential]
+	helper = store --file=/workspace/.git-credentials
