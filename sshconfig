@@ -1,0 +1,24 @@
+# Read more about SSH config files: https://linux.die.net/man/5/ssh_config
+Host runpod
+    HostName 38.80.152.148 
+    User root
+    Port 31820 
+   IdentityFile ~/.ssh/id_ed25519
+
+Host uni
+   HostName 10.1.46.55 
+   User pankaj
+   IdentityFile ~/.ssh/id_ed25519
+
+Host jarvis
+    HostName 89.169.113.54 
+    User cloud
+    IdentityFile ~/.ssh/id_ed25519
+
+Host plaksha-hpc
+    Hostname hpc.plaksha.edu.in
+    User pankaj.pansari
+
+Host plaksha-hpc-admin
+    Hostname hpc.plaksha.edu.in
+    User hpcadmin 
